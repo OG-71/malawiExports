@@ -12,6 +12,13 @@ export async function generateStaticParams() {
     { id: '6' },
   ];
 }
+// app/products/[id]/page.tsx
+
+interface PageProps {
+  params: {
+    id: string;
+  };
+}
 
 export default function ProductPage({ params }: { params: { id: string } }) {
   return (
